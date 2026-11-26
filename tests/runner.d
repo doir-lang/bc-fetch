@@ -3,6 +3,7 @@ module runner;
 private alias modules = imported!"std.meta".AliasSeq!(
 	"bc.json",
 	"bc.json.parser",
+	"bc.json.edit",
 );
 
 private int runEveryTest() {
