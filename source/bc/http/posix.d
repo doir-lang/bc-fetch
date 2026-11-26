@@ -1,7 +1,8 @@
 /// POSIX socket, DNS thread, and OpenSSL 3 TLS backend for `bc.http`.
 module bc.http.posix;
 
-version (Posix):
+version (WASI) {
+} else version (Posix):
 
 static import bc.http;
 import bc.http : buffered, digest, fail, validateInvariants;

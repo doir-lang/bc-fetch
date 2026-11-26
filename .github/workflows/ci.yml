@@ -54,3 +54,25 @@ jobs:
       - name: Build static library
         run: dub build --config=library --compiler=ldc2
 
+  wasi:
+    name: wasm32-wasi
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install D compiler
+        uses: dlang-community/setup-dlang@v2
+        with:
+          compiler: ldc-latest
+
+      - name: Install Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 'lts/*'
+
+      - name: Run unittests under Node
+        run: python3 tools/wasi.py --node
+
+      - name: Run unittests in headless Firefox
+        run: python3 tools/wasi.py --browser
