@@ -12,7 +12,8 @@ Read `STYLE.md` before writing or reviewing code.
 | Layering, naming, style | `python3 tools/lint.py` |
 | Coverage | `python3 tools/coverage.py` |
 
-`tools/lint.py` and `tools/doctest.py` enforce the mechanical rules (imports, layering, 70-line functions, recursion bounds, comment formatting, and public DDoc examples).
+OpenSSL (`libssl`, `libcrypto`) is a link-time requirement.
+`tools/lint.py` and `tools/doctest.py` enforce the mechanical rules (imports, naming (in DDoc examples and README code too), assert messages, member functions and `private` members, `bool` and `out` parameters, test annotations and module order, packed conditionals, tab indentation, layering, 70-line functions, recursion bounds, comment formatting and length, Python docstrings and ordering, and public DDoc examples); `python3 tools/lint.py --review` also lists, without failing, findings that need a reader's judgment.
 
 ## Toolchain and `-betterC` gotchas
 

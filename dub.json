@@ -12,6 +12,10 @@
     "source"
   ],
   "dependencies": {
+    "bc-threads": {
+      "repository": "git+https://github.com/doir-lang/bc-threads.git",
+      "version": "ab7dfc19f7183ada14740eff5cefea47e5f6f214"
+    },
     "libfp": {
       "repository": "git+https://github.com/doir-lang/libfp.git",
       "version": "4342d2b71a78cb459a7072aa15c3aa64a138a0f1"
@@ -37,5 +41,9 @@
         "tests"
       ]
     }
+  ],
+  "libs-posix": [
+    "ssl",
+    "crypto"
   ]
 }
