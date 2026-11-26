@@ -5,6 +5,7 @@ private alias modules = imported!"std.meta".AliasSeq!(
 	"bc.json.parser",
 	"bc.json.edit",
 	"bc.jsonrpc",
+	"bc.http.message",
 );
 
 private int runEveryTest() {
